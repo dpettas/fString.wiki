@@ -1,5 +1,5 @@
 # Basic Examples
-+ UpperCase / LowerCase 
++ UpperCase / LowerCase (Returns Type(Str) )
 
 ```fortran 
   Program Main 
@@ -15,4 +15,9 @@
     Print*, MyWord%LowerCase() ! Print LowerCase of the string MyWord
 
   End Program Main 
+
++ Pattern 
+
+
+
 ```
