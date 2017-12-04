@@ -2,3 +2,6 @@
 + [Reverse](https://github.com/dpettas/fString/wiki/Reverse)
 + [Repalce](https://github.com/dpettas/fString/wiki/Replace)
 + [Remove](https://github.com/dpettas/fString/wiki/Remove)
++ [IsDigit](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
++ [IsNumeric](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
++ [IsAlpha](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
