@@ -15,4 +15,4 @@
 + [Pattern](https://github.com/dpettas/fString/wiki/Pattern)
 
 # Operators
-+ [Multiply Integer with Type(Str)]()
++ [Multiply Integer with Type(Str)](https://github.com/dpettas/fString/wiki/Multiply-Integet-with-Type(Str))
