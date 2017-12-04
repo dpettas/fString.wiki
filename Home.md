@@ -16,3 +16,4 @@
 
 # Operators
 + [Multiply Integer with Type(Str)](https://github.com/dpettas/fString/wiki/Multiply-Integet-with-Type(Str))
++ [Assignment](https://github.com/dpettas/fString/wiki/Assignment-Operator)
