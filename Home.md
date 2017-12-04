@@ -1,6 +1,6 @@
 + [UpperCase/LowerCase](https://github.com/dpettas/fString/wiki/UpperCase-LowerCase)
 + [Reverse](https://github.com/dpettas/fString/wiki/Reverse)
-+ [Repalce](https://github.com/dpettas/fString/wiki/Replace)
++ [Replace](https://github.com/dpettas/fString/wiki/Replace)
 + [Remove](https://github.com/dpettas/fString/wiki/Remove)
 + [IsDigit](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
 + [IsNumeric](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
@@ -10,3 +10,4 @@
 + [Find](https://github.com/dpettas/fString/wiki/Find)
 + [CutSpaces](https://github.com/dpettas/fString/wiki/CutSpaces)
 + [Split](https://github.com/dpettas/fString/wiki/Split)
++ [Pattern]
