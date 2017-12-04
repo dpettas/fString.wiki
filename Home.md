@@ -1,3 +1,5 @@
+# Methods
+
 + [UpperCase/LowerCase](https://github.com/dpettas/fString/wiki/UpperCase-LowerCase)
 + [Reverse](https://github.com/dpettas/fString/wiki/Reverse)
 + [Replace](https://github.com/dpettas/fString/wiki/Replace)
@@ -11,3 +13,6 @@
 + [CutSpaces](https://github.com/dpettas/fString/wiki/CutSpaces)
 + [Split](https://github.com/dpettas/fString/wiki/Split)
 + [Pattern](https://github.com/dpettas/fString/wiki/Pattern)
+
+# Operators
++ [Multiply Integer with Type(Str)]()
