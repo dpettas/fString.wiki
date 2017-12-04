@@ -5,3 +5,4 @@
 + [IsDigit](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
 + [IsNumeric](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
 + [IsAlpha](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
++ [Count](https://github.com/dpettas/fString/wiki/Count)
