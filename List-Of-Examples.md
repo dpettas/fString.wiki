@@ -7,3 +7,4 @@
 + [IsAlpha](https://github.com/dpettas/fString/wiki/IsDigit-IsNumeric-IsAlpha)
 + [Count](https://github.com/dpettas/fString/wiki/Count)
 + [StartsWith/EndsWith](https://github.com/dpettas/fString/wiki/StartsWith-EndsWith)
++ [Find](https://github.com/dpettas/fString/wiki/Find)
