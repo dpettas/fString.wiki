@@ -9,3 +9,4 @@
 + [StartsWith/EndsWith](https://github.com/dpettas/fString/wiki/StartsWith-EndsWith)
 + [Find](https://github.com/dpettas/fString/wiki/Find)
 + [CutSpaces](https://github.com/dpettas/fString/wiki/CutSpaces)
++ [Split](https://github.com/dpettas/fString/wiki/Split)
