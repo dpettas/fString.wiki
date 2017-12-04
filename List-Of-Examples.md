@@ -8,3 +8,4 @@
 + [Count](https://github.com/dpettas/fString/wiki/Count)
 + [StartsWith/EndsWith](https://github.com/dpettas/fString/wiki/StartsWith-EndsWith)
 + [Find](https://github.com/dpettas/fString/wiki/Find)
++ [CutSpaces](https://github.com/dpettas/fString/wiki/CutSpaces)
