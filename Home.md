@@ -10,4 +10,4 @@
 + [Find](https://github.com/dpettas/fString/wiki/Find)
 + [CutSpaces](https://github.com/dpettas/fString/wiki/CutSpaces)
 + [Split](https://github.com/dpettas/fString/wiki/Split)
-+ [Pattern]
++ [Pattern](https://github.com/dpettas/fString/wiki/Pattern)
