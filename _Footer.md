@@ -1,0 +1,1 @@
+The method Find returns -1 if it could not find any position of the substring inside the string
